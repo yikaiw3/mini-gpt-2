@@ -29,7 +29,7 @@
 
 ## 使用图形化 Debug
 
-1. 在 `test.py`` 中需要的位置点击行号左侧，设置断点。
+1. 在 `test.py` 中需要的位置点击行号左侧，设置断点。
 2. 打开 Run and Debug 面板。
 3. 选择 **Debug GPT-2 (test.py)**。
 4. 点击启动，使用 F10（Step Over）、F11（Step Into）和 Shift+F11（Step Out）。
